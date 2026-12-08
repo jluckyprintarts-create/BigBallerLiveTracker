@@ -6,9 +6,11 @@
 const express = require('express');
 const path = require('path');
 const { Pool } = require('pg');
+const compression = require('compression');
 
 const app = express();
 
+app.use(compression());
 app.use(express.json());
 
 const PORT = process.env.PORT || 3000;
