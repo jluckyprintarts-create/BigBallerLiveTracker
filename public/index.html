@@ -1787,11 +1787,11 @@ document.querySelectorAll('[data-type]').forEach(button => {
 loadRecords();
 
 
-// AUTO REFRESH EVERY 30 SECONDS
+// AUTO REFRESH EVERY 2 MINUTES
 
 setInterval(() => {
   loadRecords();
-}, 30000);
+}, 120000); // refresh every 2 minutes
 
 
 // BONUS TIMER UPDATES EVERY SECOND
@@ -1816,7 +1816,7 @@ setInterval(() => {
   loadIntelligence();
   loadPerformance();
 
-}, 60000);
+}, 120000);
 
 
 // Big Win Center removed; no Big Win monitor refresh.</script><style>.tab-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:18px}.tab-btn{background:#172033;color:#94a3b8;border:1px solid #334155;padding:13px 4px;border-radius:8px;font-size:10px;font-weight:700;line-height:1.4}.tab-btn.active{background:#d4af37;color:#111827;border-color:gold}.tab-panel{display:none}.tab-panel.active{display:block}</style><script>(function(){
