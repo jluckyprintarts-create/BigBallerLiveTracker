@@ -17,7 +17,7 @@ const PORT = process.env.PORT || 3000;
 
 const POLL_INTERVAL_MS = Math.max(
   10000,
-  Number(process.env.POLL_INTERVAL_MS || 30000)
+  Number(process.env.POLL_INTERVAL_MS || 76000)
 );
 
 // SMART ANALYSIS: EVERY 5 MINUTES
